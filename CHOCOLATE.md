@@ -27,7 +27,7 @@ El proyecto sigue una arquitectura cliente-servidor desacoplada:
 
 ## Páginas del Wiki
 
--  [Arquitectura del sistema](./arquitectura.md)
+-  https://github.com/EmiltonMenaA/Chocolate---e-commerce/wiki/Entregable
 -  [Endpoints y API](./api.md)
 -  [Guía de instalación](./instalacion.md)
 
