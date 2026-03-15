@@ -4,8 +4,7 @@
 
 ##  Logo del Equipo
 
-<!-- Reemplaza la siguiente línea con tu imagen: -->
-<!-- ![Logo del equipo](./assets/logo.png) -->
+
 
 > _Coloca aquí el logo de tu equipo._
 
@@ -19,7 +18,11 @@ con el proyecto!
 
 ---
 
-## 1. Modelo Verbal Definitivo
+
+
+## 2. Modelo verbal definitivo 
+
+<Explique en qué consiste el proyecto que pretende realizar, defina el alcance del proyecto, los actores involucrados y el beneficio de la propuesta que se presentará.> 
 
 <!-- Completa esta sección con la descripción de tu proyecto -->
 
@@ -35,35 +38,7 @@ piel (*skincare*).
 
 ---
 
-## 2. Diagrama de Clases y Diagrama de Flujo
 
-###  Diagrama de Clases (Dominio del negocio)
+## 3. Diagrama de clases y diagrama de flujo 
 
-> Enfocado en los modelos del negocio. No incluye controladores ni clases
-> auxiliares.
-
-
-```
-
-**Clases principales:**
-
-
-
----
-
-###  Diagrama de Flujo
-
-
-
-
-```
-
-## 3. Diagrama de Arquitectura MVT
-
-> Arquitectura del proyecto: relación entre cliente, servidor y las capas
-> **Model – View – Template** de Django.
-
-<!-- Reemplaza con tu imagen: -->
-
-```
-```
+## 4. Diagrama de arquitectura 
