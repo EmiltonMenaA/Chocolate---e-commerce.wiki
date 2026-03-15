@@ -27,9 +27,11 @@ El proyecto sigue una arquitectura cliente-servidor desacoplada:
 
 ## Páginas del Wiki
 
--  [Entregable](https://github.com/EmiltonMenaA/Chocolate---e-commerce/wiki/Entregable)
--  [Endpoints y API](./api.md)
--  [Guía de instalación](./instalacion.md)
+| Página | Descripción |
+|--------|-------------|
+| [ Entregable](https://github.com/EmiltonMenaA/Chocolate---e-commerce/wiki/Entregable) | Logo del equipo, modelo verbal, diagramas de clases, flujo y arquitectura |
+| [ Guía de estilo de programación](https://github.com/EmiltonMenaA/Chocolate---e-commerce/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n) | Convenciones de nombres, formato de código, buenas prácticas |
+| [Reglas de programación](https://github.com/EmiltonMenaA/Chocolate---e-commerce/wiki/Reglas-de-programaci%C3%B3n) | Reglas obligatorias del equipo para el desarrollo del proyecto |
 
 
 
