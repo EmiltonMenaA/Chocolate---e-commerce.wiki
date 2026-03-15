@@ -44,7 +44,7 @@ urlpatterns = [
 - Usar `prettier` para formatear JS/JSX automáticamente.
 
 
-```
+
 
 ---
 
@@ -62,11 +62,12 @@ urlpatterns = [
 - Nombrar campos de forma explícita y semántica.
 - Nunca eliminar datos críticos sin estrategia de respaldo.
 - Todo cambio de modelo debe generar su migración correspondiente.
-```bash
+
+
 # Después de modificar un modelo, siempre ejecutar:
 python manage.py makemigrations
 python manage.py migrate
-```
+
 
 ---
 
