@@ -1,1 +1,35 @@
-Welcome to the Chocolate---e-commerce wiki!
+# 🍫 Chocolate — Wiki del Proyecto
+
+## Descripción
+
+**Chocolate** es una aplicación de e-commerce especializada en productos de
+cuidado de la piel (*skincare*). Permite a los usuarios explorar un catálogo
+de productos, gestionar su carrito de compras y realizar pedidos de forma
+sencilla e intuitiva.
+
+El proyecto sigue una arquitectura cliente-servidor desacoplada:
+
+- **Frontend:** React + Vite — interfaz rápida, reactiva y modular.
+- **Backend:** Django 4 — API REST que expone endpoints y maneja toda
+  la lógica de negocio (autenticación, gestión de productos, pedidos, etc.).
+
+---
+
+## Integrantes
+
+| Nombre | Rol |
+|--------|-----|
+| - Emilton Mena Acevedo | Arquitecto-Programador |
+| - Mariana Hincapie Henao | Progamadora |
+| - Fabian Andres Buritica Cardozo| Programador |
+
+---
+
+## Páginas del Wiki
+
+-  [Arquitectura del sistema](./arquitectura.md)
+-  [Endpoints y API](./api.md)
+-  [Guía de instalación](./instalacion.md)
+
+
+
