@@ -33,6 +33,9 @@ Reglas esenciales para nuestro projecto. Estas reglas son obligatorias.
 ## Reglas para pruebas
 - Ningun feature de backend se da por terminado sin pruebas basicas.
 
-## Regla de cumplimiento del equipo
-Si un integrante envia un push que no cumple esta pagina o la guia de estilo, se debe rechazar el cambio y remitir al autor 
+##  Regla de Cumplimiento del Equipo
+
+> Si un integrante envía un push que no cumple esta página o la
+> [Guía de estilo de programación](./Gu%C3%ADa-de-estilo-de-programaci%C3%B3n),
+> el cambio **debe rechazarse** y remitirse al autor para corrección.
 
