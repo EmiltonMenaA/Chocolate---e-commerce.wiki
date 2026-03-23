@@ -40,4 +40,7 @@ mediante una API REST con autenticación JWT y desplegables con Docker.
 
 ## 3. Diagrama de clases y diagrama de flujo 
 
+<img width="7028" height="5533" alt="beauty" src="https://github.com/user-attachments/assets/d59422a5-8fd8-4768-9188-065755a61a69" />
+
+
 ## 4. Diagrama de arquitectura 
