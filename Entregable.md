@@ -125,6 +125,7 @@ erDiagram
   Perfil ||--o{ Resena : escribe
 ```
 
+Diagramas de flujo 
 
 ```mermaid
 flowchart TD
@@ -151,5 +152,56 @@ flowchart TD
     classDef amber fill:#FAEEDA,stroke:#854F0B,color:#412402
 ```
 
+
+
+```mermaid
+flowchart TD
+    A([Usuario registrado]):::gray --> B[Iniciar sesión\nEmail y contraseña]:::amber
+    B --> C[Página de inicio\nAcceso completo]:::purple
+
+    C --> D[Skin quiz\nRecomendación rutina]:::teal
+    C --> E[Catálogo\nVer productos]:::teal
+    C --> F[Tiendas\nBuscar boutique]:::teal
+
+    E --> G[Detalle de producto\nImagen, precio, stock]:::teal
+    G --> H[Carrito de compras\nAgregar o quitar items]:::teal
+    H --> I[Checkout y pago\nDatos, método, confirmar]:::purple
+
+    H --> J[Mi perfil\nDashboard personal]:::blue
+    J --> K[Total gastado]:::blue
+    J --> L[Historial de compras]:::blue
+    J --> M[Estado del pedido]:::blue
+
+    classDef gray   fill:#D3D1C7,stroke:#5F5E5A,color:#2C2C2A
+    classDef amber  fill:#FAEEDA,stroke:#854F0B,color:#412402
+    classDef purple fill:#EEEDFE,stroke:#534AB7,color:#26215C
+    classDef teal   fill:#E1F5EE,stroke:#0F6E56,color:#04342C
+    classDef blue   fill:#E6F1FB,stroke:#185FA5,color:#042C53
+```
+
+```mermaid
+flowchart TD
+    A([Usuario registrado]):::gray --> B[Iniciar sesión\nEmail y contraseña]:::amber
+    B --> C[Página de inicio\nAcceso completo]:::purple
+
+    C --> D[Skin quiz\nRecomendación rutina]:::teal
+    C --> E[Catálogo\nVer productos]:::teal
+    C --> F[Tiendas\nBuscar boutique]:::teal
+
+    E --> G[Detalle de producto\nImagen, precio, stock]:::teal
+    G --> H[Carrito de compras\nAgregar o quitar items]:::teal
+    H --> I[Checkout y pago\nDatos, método, confirmar]:::purple
+
+    H --> J[Mi perfil\nDashboard personal]:::blue
+    J --> K[Total gastado]:::blue
+    J --> L[Historial de compras]:::blue
+    J --> M[Estado del pedido]:::blue
+
+    classDef gray   fill:#D3D1C7,stroke:#5F5E5A,color:#2C2C2A
+    classDef amber  fill:#FAEEDA,stroke:#854F0B,color:#412402
+    classDef purple fill:#EEEDFE,stroke:#534AB7,color:#26215C
+    classDef teal   fill:#E1F5EE,stroke:#0F6E56,color:#04342C
+    classDef blue   fill:#E6F1FB,stroke:#185FA5,color:#042C53
+```
 
 ## 4. Diagrama de arquitectura 
