@@ -206,4 +206,4 @@ flowchart TD
 
 ## 4. Diagrama de arquitectura 
 
-<img width="1234" height="998" alt="Chocolate drawio" src="https://github.com/user-attachments/assets/4b7411d5-fa7a-4ae8-a24f-996112ad1602" />
+![WhatsApp Image 2026-03-23 at 11 44 13 AM](https://github.com/user-attachments/assets/91ea23c0-f7a0-4973-af1d-5ea8521cb39e)
