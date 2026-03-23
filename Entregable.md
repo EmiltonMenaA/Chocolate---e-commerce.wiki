@@ -40,7 +40,90 @@ mediante una API REST con autenticación JWT y desplegables con Docker.
 
 ## 3. Diagrama de clases y diagrama de flujo 
 
-<img width="7028" height="5533" alt="beauty" src="https://github.com/user-attachments/assets/d59422a5-8fd8-4768-9188-065755a61a69" />
+```mermaid
+erDiagram
+  User {
+    UUID id PK
+    Email email
+    Hash password
+    datetime date_joined
+  }
+  Perfil {
+    UUID id PK
+    OneToOne user FK
+    str nombre
+    str telefono
+    str direccion
+  }
+  Carrito {
+    UUID id PK
+    Decimal precioTotal
+  }
+  ItemCarrito {
+    int id PK
+    int cantidad
+    Decimal subtotal
+  }
+  Wishlist {
+    UUID id PK
+  }
+  Producto {
+    UUID id PK
+    str nombre
+    str descripcion
+    Decimal precio
+    int stock
+    str marca
+    str imagen
+    bool activo
+  }
+  Pedido {
+    UUID id PK
+    datetime fecha
+    Decimal total
+    Enum estado
+  }
+  Pago {
+    UUID id PK
+    Decimal monto
+    datetime fecha
+    str transactionId
+    Enum metodo
+    Enum estado
+  }
+  Envio {
+    UUID id PK
+    str direccionEntrega
+    Date fechaEntrega
+    str numeroGuia
+    Enum estado
+  }
+  DetallePedido {
+    int id PK
+    int cantidad
+    Decimal precioUnitario
+    Decimal subtotal
+  }
+  Resena {
+    UUID id PK
+    int calificacion
+    str comentario
+    datetime fecha
+  }
+
+  User ||--|| Perfil : tiene
+  Perfil ||--|| Carrito : tiene
+  Perfil ||--o{ Pedido : realiza
+  Carrito ||--o{ ItemCarrito : contiene
+  ItemCarrito }o--|| Producto : referencia
+  Wishlist }o--o{ Producto : guarda
+  Pedido ||--|| Pago : genera
+  Pedido ||--|| Envio : tiene
+  Pedido ||--o{ DetallePedido : contiene
+  DetallePedido }o--|| Producto : referencia
+  Resena }o--|| Producto : recibe
+  Perfil ||--o{ Resena : escribe
+```
 
 
 ## 4. Diagrama de arquitectura 
