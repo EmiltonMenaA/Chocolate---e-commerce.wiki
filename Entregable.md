@@ -126,4 +126,30 @@ erDiagram
 ```
 
 
+```mermaid
+flowchart TD
+    A([Usuario no registrado]):::gray --> B[Página de inicio]:::purple
+
+    B --> C[Skin quiz\nRecomendación rutina]:::teal
+    B --> D[Catálogo\nVer productos]:::teal
+    B --> E[Tiendas\nBuscar boutique]:::teal
+
+    D --> F[Detalle de producto\nImagen, precio, stock]:::teal
+    F --> G[Carrito de compras\nSin login requerido]:::teal
+
+    G --> H
+
+    subgraph auth [" Requiere autenticación "]
+        H[Proceder al pago\nSistema pide iniciar sesión]:::amber
+    end
+
+    H --> I[Checkout y pago\nDatos, método, confirmar]:::purple
+
+    classDef gray  fill:#D3D1C7,stroke:#5F5E5A,color:#2C2C2A
+    classDef purple fill:#EEEDFE,stroke:#534AB7,color:#26215C
+    classDef teal  fill:#E1F5EE,stroke:#0F6E56,color:#04342C
+    classDef amber fill:#FAEEDA,stroke:#854F0B,color:#412402
+```
+
+
 ## 4. Diagrama de arquitectura 
