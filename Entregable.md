@@ -5,8 +5,8 @@
 ##  Logo del Equipo
 
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/d6be4ef4-ec2f-4dab-9dd7-adfc37bb29cb" />
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/3b8bcc27-dfd0-4dbb-8216-1eac416919fc" />
 
 
 ---
